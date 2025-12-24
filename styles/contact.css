@@ -1,0 +1,514 @@
+/*  UNIVERSAL SELECTOR */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/*  NAVBAR */
+#navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 15px 80px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+  height: 100px;
+}
+
+/*  LOGO */
+#logo-image img {
+  width: 120px;
+  cursor: pointer;
+}
+
+/*  NAV LINKS */
+#links ul {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  
+}
+
+#links li {
+  list-style: none;
+}
+
+#links a {
+  text-decoration: none;
+  color: #131313;
+  font-size: 13px;
+  font-weight: 300;
+  padding: 10px;
+  transition: color 0.3s ease;
+}
+
+#links a:hover {
+  color: #a9967a;
+}
+
+/*  BUTTON */
+#btn-1 button {
+  height: 45px;
+  width: 140px;
+  background-color: #fff;
+  color: #000;
+  font-size: 14px;
+  border: 1px solid #000;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+  
+}
+
+#btn-1 button:hover {
+  background-color: #000;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+/* HAMBURGER ICON */
+.hamburger {
+  display: none;
+  font-size: 25px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/*  RESPONSIVE DESIGN */
+
+/*  Tablets (max-width: 992px) */
+@media (max-width: 992px) {
+  #navbar {
+    padding: 10px 40px;
+  }
+
+  #links ul {
+    gap: 20px;
+  }
+
+  #btn-1 button {
+    width: 130px;
+  }
+}
+
+/*  Mobile View (max-width: 768px) */
+@media (max-width: 768px) {
+  /* Show hamburger */
+  .hamburger {
+    display: block;
+  }
+
+  /* Hide links and button by default */
+  #links,
+  #btn-1 {
+    display: none;
+    width: 100%;
+  }
+
+  /* When navbar is active (clicked) */
+  #navbar.active #links,
+  #navbar.active #btn-1 {
+    display: block;
+    text-align: center;
+    background-color: #ffffff;
+    padding: 10px 0;
+  }
+
+  #links ul {
+    flex-direction: column;
+    gap: 15px;
+    margin: 10px 0;
+  }
+
+  #btn-1 button {
+    margin-top: 10px;
+    width: 150px;
+  }
+}
+
+/*  Small Mobile Devices (max-width: 480px) */
+@media (max-width: 480px) {
+  #navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+  }
+
+  #logo-image img {
+    width: 100px;
+  }
+
+  #links ul {
+    gap: 10px;
+  }
+
+  #btn-1 button {
+    width: 120px;
+    height: 40px;
+    font-size: 13px;
+  }
+}
+
+/* main content */
+
+#about-bg{
+    background: url("../images/testmonial-bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 90vh;
+    width: 100%;
+}
+#about-bg h1{
+    padding-top: 22%;
+    text-align: center;
+    color:#fff;
+    font-size: 55px;
+    letter-spacing: 3px;
+}
+
+/* Tablets (max-width: 1024px) */
+@media (max-width: 1024px) {
+  #about-bg {
+    height: 70vh;
+  }
+  #about-bg h1 {
+    font-size: 45px;
+    padding-top: 25%;
+  }
+}
+
+/* Large phones / small tablets (max-width: 768px) */
+@media (max-width: 768px) {
+  #about-bg {
+    height: 60vh;
+    background-position: center;
+  }
+  #about-bg h1 {
+    font-size: 36px;
+    padding-top: 25%;
+    letter-spacing: 2px;
+  }
+}
+
+/* Small phones (max-width: 480px) */
+@media (max-width: 480px) {
+  #about-bg {
+    height: 50vh;
+    background-position: center;
+  }
+  #about-bg h1 {
+    font-size: 26px;
+    padding-top: 42%;
+    letter-spacing: 1px;
+
+  }
+}
+ #contact-form{
+    margin-top: 150px;
+ }
+#contact-form h1{
+    text-align: center;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#contact-form textarea{
+    margin-top: 70px;
+    margin-left: 300px;
+    height: 200px;
+    width:500px;
+    padding: 20px;
+    font-size: 16px;
+    color:#a9967a;
+}
+
+.one{
+    margin-top: 100px;
+    margin-left: 150px;
+    height: 50px;
+    width:350px;
+    padding:10px;
+    font-size: 16px;
+}
+#subject{
+    margin-left: 300px;
+    margin-top: 100px;
+    height: 50px;
+    width:600px;
+    padding: 10px;
+    color:#a9967a;
+}
+#contact-form button{
+    margin-left: 480px;
+    margin-top: 60px;
+    height: 50px;
+    width: 200px;
+    background-color: transparent;
+    font-size: 17px;
+    border:1px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#contact-form button:hover{
+    background-color: #000;
+    color:#fff;
+    transition: 1s;
+}
+
+/* Medium Devices (Tablets) */
+@media (max-width: 992px) {
+  #contact-form textarea {
+    margin-left: 100px;
+    width: 400px;
+  }
+  .one {
+    margin-left: 100px;
+    width: 300px;
+  }
+  #subject {
+    margin-left: 100px;
+    width: 400px;
+  }
+  #contact-form button {
+    margin-left: 200px;
+  }
+}
+
+/* Small Devices (Large Phones) */
+@media (max-width: 768px) {
+  #contact-form textarea,
+  .one,
+  #subject {
+    margin-left: 50px;
+    width: 80%;
+  }
+  #contact-form button {
+    margin-left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* Extra Small Devices (Phones) */
+@media (max-width: 480px) {
+  #contact-form {
+    margin-top: 100px;
+  }
+  #contact-form textarea,
+  .one,
+  #subject {
+    margin-left: 20px;
+    width: 90%;
+    font-size: 15px;
+  }
+  #contact-form button {
+    width: 150px;
+    height: 45px;
+    font-size: 15px;
+    margin-left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+
+
+#footer{
+  background-color: #000;
+  height: 120vh;
+  width:100% ;
+  margin-top: 100px;
+}
+#footer h1{
+  color:#fff;
+  text-align: center;
+  padding-top: 50px;
+  font-weight: 400;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#footer p{
+  text-align: center;
+  color: #fff;
+  padding-top: 50px;
+}
+#footer hr{
+  color:#fff;
+  margin-left: 15%;
+  margin-right: 15%;
+  margin-top: 50px;
+  
+}
+
+#footer-links{
+  display: flex;
+  flex: 2;
+  gap: 50px;
+}
+#navigation h4{
+  color:#fff;
+  text-align: center;
+  margin-top: 100px;
+  margin-left: 200px;
+}
+#navigation li{
+  color:#fff;
+  cursor: pointer;
+  margin-top: 15px;
+  margin-left: 200px;
+  list-style-type: none;
+}
+#navigation li:hover{
+  color:#a9967a;
+}
+
+#service-links h4{
+  color:#fff;
+  text-align: center;
+  margin-top: 100px;
+  margin-left: 200px;
+}
+#service-links li{
+    color:#fff;
+  cursor: pointer;
+  margin-top: 15px;
+  margin-left: 200px;
+  list-style-type: none;
+}
+#service-links li:hover{
+  color: #a9967a;
+}
+
+#speak-now h4{
+   color:#fff;
+  text-align: center;
+  margin-top: 100px;
+  margin-left: 150px;
+}
+#speak-now li{
+  color:#fff;
+  cursor: pointer;
+  margin-top: 15px;
+  margin-left: 200px;
+  list-style-type: none;
+}
+#speak-now li:hover{
+   color: #a9967a;
+}
+footer p{
+  color:#fff;
+  font-weight: 400;
+  font-size: 13px;
+  margin-top: 30px;
+}
+footer span{
+  color:#808080 ;
+}
+
+/* =========================== */
+@media (max-width: 1024px) {
+  #footer {
+    height: auto;
+    padding-bottom: 60px;
+  }
+
+  #footer-links {
+    gap: 60px;
+    flex-wrap: wrap;
+  }
+
+  #navigation h4,
+  #service-links h4,
+  #speak-now h4 {
+    margin-top: 60px;
+  }
+
+  #navigation li,
+  #service-links li,
+  #speak-now li {
+    font-size: 15px;
+  }
+
+  #footer p {
+    font-size: 15px;
+    padding: 20px;
+  }
+}
+
+/* =========================== */
+/* 📱 Mobile View (max-width: 768px) */
+/* =========================== */
+@media (max-width: 768px) {
+  #footer {
+    height: auto;
+    padding: 50px 0;
+  }
+
+  #footer-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  #navigation,
+  #service-links,
+  #speak-now {
+    margin: 0;
+  }
+
+  #navigation h4,
+  #service-links h4,
+  #speak-now h4 {
+    margin-top: 20px;
+    font-size: 18px;
+    margin-left: 0px;
+  }
+
+  #navigation li,
+  #service-links li,
+  #speak-now li {
+    margin-left: 0px;
+    font-size: 14px;
+  }
+
+  #footer p {
+    font-size: 14px;
+  }
+}
+
+/* =========================== */
+/* 📱 Small Mobile View (max-width: 480px) */
+/* =========================== */
+@media (max-width: 480px) {
+  #footer {
+    padding: 40px 10px;
+  }
+
+  #footer h1 {
+    font-size: 22px;
+  }
+
+  #footer p {
+    font-size: 13px;
+    padding: 0 15px;
+  }
+
+  #navigation h4,
+  #service-links h4,
+  #speak-now h4 {
+    font-size: 16px;
+  }
+
+  #navigation li,
+  #service-links li,
+  #speak-now li {
+    font-size: 13px;
+  }
+
+  footer p {
+    font-size: 12px;
+  }
+}
